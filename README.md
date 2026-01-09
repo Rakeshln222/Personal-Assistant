@@ -1,4 +1,3 @@
-
 # 3D Personal Assistant
 
 A visually interactive **3D personal assistant web app** that helps users manage events, view a calendar, and chat with an assistant. This project combines HTML, CSS, and JavaScript to create a sleek, animated, and responsive interface.
@@ -90,8 +89,4 @@ Simply open `index.html` in any modern web browser.
 * Integrate with a real AI API for smarter chat responses.
 * Add event reminders and notifications.
 * Enable cloud sync for events and chat history.
-
-## 📜 License
-
-This project is licensed under the MIT License — free to use and modify.
 
